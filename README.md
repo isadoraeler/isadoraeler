@@ -49,10 +49,10 @@ Tenho interesse em desenvolvimento de software, criação de interfaces, program
 ## 🚀 Projetos em destaque
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [**Detector de produtos**](https://github.com/isadoraeler/NOME-DO-REPO) | Detecção de produtos em imagens com visão computacional | Python, YOLOv7 |
-| [**WasteWise**](https://github.com/isadoraeler/NOME-DO-REPO) | Aplicação com modelo de IA e interface web para apoiar o descarte correto de resíduos | Python, PyTorch, Gradio, SQLite |
-| [**StudyTrack**](https://github.com/isadoraeler/NOME-DO-REPO) | Aplicação web para organizar e acompanhar os estudos | Python, Flask, PostgreSQL, Docker |
-| [**Landing Page**](https://github.com/isadoraeler/NOME-DO-REPO) | Página web com interface moderna e responsiva | HTML5, CSS3, JavaScript |
+| [**Detector de produtos**](https://github.com/isadoraeler/detector-produtos-higiene) | Detecção de produtos em imagens com visão computacional | Python, YOLOv7 |
+| [**WasteWise**](https://github.com/isadoraeler/wastewise) | Aplicação com modelo de IA e interface web para apoiar o descarte correto de resíduos | Python, PyTorch, Gradio, SQLite |
+| [**StudyTrack**](https://github.com/isadoraeler/studytrack) | Aplicação web para organizar e acompanhar os estudos | Python, Flask, PostgreSQL, Docker |
+| [**Landing Page**](https://github.com/isadoraeler/Landing-Page) | Página web com interface moderna e responsiva | HTML5, CSS3, JavaScript |
 
 👉 Veja todos no meu [portfólio](https://isadoraeler.github.io/portfolio)
 
