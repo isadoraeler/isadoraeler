@@ -46,6 +46,18 @@ Tenho interesse em desenvolvimento de software, criação de interfaces, program
 
 ---
 
+## 🚀 Projetos em destaque
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [**Detector de produtos**](https://github.com/isadoraeler/NOME-DO-REPO) | Detecção de produtos com visão computacional | Python, YOLOv7 |
+| [**LifeXP**](https://github.com/isadoraeler/NOME-DO-REPO) | App gamificado de hábitos, com tarefas, XP e progresso | React Native, Figma |
+| [**EcoVida**](https://github.com/isadoraeler/NOME-DO-REPO) | Descreva em uma frase | Tecnologias |
+| [**Customer Insights**](https://github.com/isadoraeler/NOME-DO-REPO) | App com telas de clientes e compras | React Native, Expo |
+
+👉 Veja todos no meu [portfólio](https://isadoraeler.github.io/portfolio)
+
+---
+
 ## GitHub Stats
 
 <p>
